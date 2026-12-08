@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cars | Car Rental</title>
+  <meta name="description" content="Our six rental cars with photos, seats and price per day.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="card top">
+    <a class="logo" href="index.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-3.2l1.8-4.3A2 2 0 0 1 7.6 7.2h8.8a2 2 0 0 1 1.8 1.3l1.8 4.3V16"/><path d="M3 16h18v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M4.5 12.5h15"/><circle cx="7.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg></span>Car Rental</a>
+    <nav class="pills" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="cars.html" class="active" aria-current="page">Cars</a>
+      <a href="booking.html">Booking</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="btn" href="booking.html">Book a car</a>
+  </header>
+
+  <main>
+    <section class="card page-head">
+      <div>
+        <h1>Our cars</h1>
+        <p class="muted">Six cars to choose from. Every price is for one full day.</p>
+      </div>
+      <div class="pills filters" role="group" aria-label="Filter by type">
+        <button type="button" class="active" data-filter="all">All</button>
+        <button type="button" data-filter="Sedan">Sedan</button>
+        <button type="button" data-filter="SUV">SUV</button>
+        <button type="button" data-filter="Hatchback">Hatchback</button>
+      </div>
+    </section>
+
+    <div class="car-list">
+      <article class="card car" data-type="Sedan">
+        <div class="photo"><img src="images/corolla.jpg" alt="Toyota Corolla" loading="lazy"></div>
+        <div class="car-body">
+          <h3>Toyota Corolla</h3>
+          <div class="car-tags">
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-3.2l1.8-4.3A2 2 0 0 1 7.6 7.2h8.8a2 2 0 0 1 1.8 1.3l1.8 4.3V16"/><path d="M3 16h18v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M4.5 12.5h15"/><circle cx="7.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg>Sedan</span>
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>5 seats</span>
+          </div>
+          <div class="car-foot">
+            <p class="big">Rs. 7,000<small> / day</small></p>
+            <a class="btn" href="booking.html?car=Toyota%20Corolla">Book</a>
+          </div>
+        </div>
+      </article>
+      <article class="card car" data-type="Sedan">
+        <div class="photo"><img src="images/civic.jpg" alt="Honda Civic" loading="lazy"></div>
+        <div class="car-body">
+          <h3>Honda Civic</h3>
+          <div class="car-tags">
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-3.2l1.8-4.3A2 2 0 0 1 7.6 7.2h8.8a2 2 0 0 1 1.8 1.3l1.8 4.3V16"/><path d="M3 16h18v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M4.5 12.5h15"/><circle cx="7.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg>Sedan</span>
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>5 seats</span>
+          </div>
+          <div class="car-foot">
+            <p class="big">Rs. 9,000<small> / day</small></p>
+            <a class="btn" href="booking.html?car=Honda%20Civic">Book</a>
+          </div>
+        </div>
+      </article>
+      <article class="card car" data-type="SUV">
+        <div class="photo"><img src="images/sportage.jpg" alt="Kia Sportage" loading="lazy"></div>
+        <div class="car-body">
+          <h3>Kia Sportage</h3>
+          <div class="car-tags">
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-3.2l1.8-4.3A2 2 0 0 1 7.6 7.2h8.8a2 2 0 0 1 1.8 1.3l1.8 4.3V16"/><path d="M3 16h18v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M4.5 12.5h15"/><circle cx="7.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg>SUV</span>
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>5 seats</span>
+          </div>
+          <div class="car-foot">
+            <p class="big">Rs. 11,000<small> / day</small></p>
+            <a class="btn" href="booking.html?car=Kia%20Sportage">Book</a>
+          </div>
+        </div>
+      </article>
+      <article class="card car" data-type="SUV">
+        <div class="photo"><img src="images/fortuner.jpg" alt="Toyota Fortuner" loading="lazy"></div>
+        <div class="car-body">
+          <h3>Toyota Fortuner</h3>
+          <div class="car-tags">
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-3.2l1.8-4.3A2 2 0 0 1 7.6 7.2h8.8a2 2 0 0 1 1.8 1.3l1.8 4.3V16"/><path d="M3 16h18v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M4.5 12.5h15"/><circle cx="7.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg>SUV</span>
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>7 seats</span>
+          </div>
+          <div class="car-foot">
+            <p class="big">Rs. 15,000<small> / day</small></p>
+            <a class="btn" href="booking.html?car=Toyota%20Fortuner">Book</a>
+          </div>
+        </div>
+      </article>
+      <article class="card car" data-type="Hatchback">
+        <div class="photo"><img src="images/cultus.jpg" alt="Suzuki Cultus" loading="lazy"></div>
+        <div class="car-body">
+          <h3>Suzuki Cultus</h3>
+          <div class="car-tags">
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-3.2l1.8-4.3A2 2 0 0 1 7.6 7.2h8.8a2 2 0 0 1 1.8 1.3l1.8 4.3V16"/><path d="M3 16h18v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M4.5 12.5h15"/><circle cx="7.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg>Hatchback</span>
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>5 seats</span>
+          </div>
+          <div class="car-foot">
+            <p class="big">Rs. 4,500<small> / day</small></p>
+            <a class="btn" href="booking.html?car=Suzuki%20Cultus">Book</a>
+          </div>
+        </div>
+      </article>
+      <article class="card car" data-type="Hatchback">
+        <div class="photo"><img src="images/alto.jpg" alt="Suzuki Alto" loading="lazy"></div>
+        <div class="car-body">
+          <h3>Suzuki Alto</h3>
+          <div class="car-tags">
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-3.2l1.8-4.3A2 2 0 0 1 7.6 7.2h8.8a2 2 0 0 1 1.8 1.3l1.8 4.3V16"/><path d="M3 16h18v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M4.5 12.5h15"/><circle cx="7.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg>Hatchback</span>
+            <span class="tag"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></svg>4 seats</span>
+          </div>
+          <div class="car-foot">
+            <p class="big">Rs. 3,500<small> / day</small></p>
+            <a class="btn" href="booking.html?car=Suzuki%20Alto">Book</a>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <section class="card credits" id="credits">
+      <p>Photos from Wikimedia Commons.
+      Toyota Corolla by Kevauto, <a href="https://commons.wikimedia.org/wiki/File:2020_Toyota_Corolla_SE,_front_2.29.20.jpg">CC BY-SA 4.0</a>.
+      Honda Civic by Elise240SX, <a href="https://commons.wikimedia.org/wiki/File:2022_Honda_Civic_Touring_in_Lunar_Silver_Metallic,_Front_Left,_05-10-2022.jpg">CC BY-SA 4.0</a>.
+      Kia Sportage by LuvsMG481, <a href="https://commons.wikimedia.org/wiki/File:2025_Kia_Sportage_S_front_only.jpg">CC BY-SA 4.0</a>.
+      Toyota Fortuner by NZ Car Freak, <a href="https://commons.wikimedia.org/wiki/File:2015_Toyota_Fortuner_(New_Zealand).jpg">CC BY-SA 4.0</a>.
+      Suzuki Cultus by M 93, <a href="https://commons.wikimedia.org/wiki/File:Suzuki_Celerio_1.0_Club_%E2%80%93_Frontansicht,_26._Juli_2015,_D%C3%BCsseldorf.jpg">CC BY-SA 3.0 de</a>.
+      Suzuki Alto by TTTNIS, <a href="https://commons.wikimedia.org/wiki/File:Suzuki_Alto_HA37S_A.jpg">CC0</a>.</p>
+    </section>
+  </main>
+
+  <footer class="card foot">
+    <div class="about">
+      <a class="logo" href="index.html"><span class="logo-mark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16v-3.2l1.8-4.3A2 2 0 0 1 7.6 7.2h8.8a2 2 0 0 1 1.8 1.3l1.8 4.3V16"/><path d="M3 16h18v1.5a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/><path d="M4.5 12.5h15"/><circle cx="7.5" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg></span>Car Rental</a>
+      <p>Six cars for rent in Karachi, from small hatchbacks to a seven seat SUV.</p>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="cars.html">Cars</a></li>
+        <li><a href="booking.html">Booking</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul>
+        <li><a href="tel:03001234567">0300 1234567</a></li>
+        <li><a href="mailto:info@carrental.example">info@carrental.example</a></li>
+        <li>Main Boulevard, Karachi</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Legal</h3>
+      <ul>
+        <li><a href="terms.html">Terms of service</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+      </ul>
+    </div>
+    <div class="foot-bottom">
+      <p>Car Rental Project, BS(AI) 1A, Fall 2026</p>
+      <p>Photos from Wikimedia Commons, credits on the <a href="cars.html#credits">cars page</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
